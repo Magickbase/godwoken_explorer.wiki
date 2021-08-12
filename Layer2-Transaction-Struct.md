@@ -1,6 +1,6 @@
 ### sudt transfer
 ```
-l2 transaction: {
+{
   raw: {
     from_id: '0x76b',
     to_id: '0x1',
