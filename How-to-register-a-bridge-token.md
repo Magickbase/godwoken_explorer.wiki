@@ -7,6 +7,14 @@ There are two tabs in the admin panel: `Smart Contract` and `UDT`, they are both
 3. Deploy a proxy contract for this UDT and get a contract address.
 3. bridge_account_eth_address is contract addresss above.
 4. Create a smart contract info in the `Contract` tab, eth_address is contract address above. Then fill others contract info if have.
+    - eth address(required): the eth address of the deployed contract
+    - name(required): contract name
+    - contract source code(required)
+    - abi(required): compiled from contract source code, you can compile the contract online(https://remix.ethereum.org/#optimize=false&runs=200&evmVersion=null&version=soljson-v0.6.12+commit.27d51765.js)
+    - constructor arguments(required)
+    - compiler version(required): solidity compiler version used when you deploy the contract
+    - compiler file format(required): file format when you compile the contract, `solidity single file (Default)` | `solidity multiple files` | `solidity standard json input` | `vyper`
+    - other info(optional): any info to appended
 
 After all these steps the bridge token is ready in GwScan.
 
