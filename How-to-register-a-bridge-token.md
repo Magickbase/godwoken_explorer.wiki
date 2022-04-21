@@ -2,7 +2,7 @@
 There are two tabs in the admin panel: `Smart Contract` and `UDT`, they are both required to add info of a bridge token
 
 ### Steps:
-1. Deposit a UDT from layer1 to layer2.
+1. Deposit an UDT from layer1 to layer2.
 2. After sync, UDT tab will have an UDT that deposit from layer1.You need to pay attention to script_hash or script args that is same as your deposit.
 3. Deploy a proxy contract for this UDT and get a contract address.
 3. bridge_account_eth_address is contract addresss above.
