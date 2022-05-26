@@ -16,3 +16,5 @@ account script:
   }
 eth_address: 0x519d1f63343358c5e0cbf07c3710fc8e36cb5a83
 ```
+- - - - -
+v1.1 之后 short_address 已经移除， 从而EOA user 和 Contract user 都使用 eth_address 来作为唯一地址
